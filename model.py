@@ -1849,9 +1849,9 @@ def full_model_forward(x_ids, model_params):
     caches = {}
     logits = forward_dict['logits']
     caches['emb'] = tok_emb_cache
-    caches['blocks'] = blocks
-    caches['ln_f'] = model_params['ln_f']
-    caches['lm_head'] = model_params['lm_head']
+    caches['blocks'] = transformer_cache
+    caches['ln_f'] = layernorm_cache
+    caches['lm_head'] = forward_dict['cache']
 
     return logits, caches
     pass
@@ -1983,8 +1983,55 @@ def adam_parameter_update(param, m_hat, v_hat, lr, eps):
     return param
     pass
 
-# Step 154 - wire_full_training_loop (not yet solved)
-# TODO: implement
+# Step 154 - wire_full_training_loop
+def wire_full_training_loop(params, train_ids, val_ids, block_size, batch_size, n_steps, lr, betas, eps):
+    """Run the full GPT training loop for n_steps and return (updated_params, history)."""
+    # TODO: drive sample-batch -> forward -> loss -> backward -> Adam-update for n_steps...
+    rng = np.random.default_rng()
+
+    def adam_update(params, grads, m, v, t):
+        for key in params:
+            if isinstance(params[key], dict):
+                params[key], m[key], v[key] = adam_update(params[key], grads[key], m[key], v[key], t)
+            elif isinstance(params[key], list):
+                results = [adam_update(pi, gi, mi, vi, t) for pi, gi, mi, vi in zip(params[key], grads[key], m[key], v[key])]
+                params[key] = [result[0] for result in results]
+                m[key] = [result[1] for result in results]
+                v[key] = [result[2] for result in results]
+            else:
+                m[key] = adam_update_first_moment(m[key], grads[key], betas[0])
+                v[key] = adam_update_second_moment(v[key], grads[key], betas[1])
+                m_hat, v_hat = adam_bias_correction(m[key], v[key], betas[0], betas[1], t)
+                params[key] = adam_parameter_update(params[key], m_hat, v_hat, lr, eps)
+        return params, m, v
+    
+    # initialize parameters
+    adam_m, adam_v = initialize_adam_moments(params)
+    t = initialize_adam_step_counter()
+    history = []
+
+    # calculate according to sample-batch - forward - loss - backward - adam_update
+    for step in range(n_steps):
+        X, Y = get_batch(train_ids, block_size, batch_size ,rng)
+        logits, caches = full_model_forward(X, params)
+        # calculate loss
+        logits_flat = logits.reshape(-1, logits.shape[-1])
+        targets_flat = Y.reshape(-1)
+        probs = logits_to_probs_rowwise(logits_flat)
+        loss = cross_entropy_loss(probs, targets_flat)
+        # calculate dlogits
+        dlogits_flat = compute_dlogits(probs, targets_flat)
+        dlogits = dlogits_flat.reshape(logits.shape)
+        # calculate backward process
+        caches['emb'] = {'tok_cache': caches['emb'], 'seq_len': dlogits.shape[1]}
+        grads = full_model_backward(dlogits, caches, params)
+        # adam update
+        t += 1 # update t every loop
+        params, adam_m, adam_v = adam_update(params, grads, adam_m, adam_v, t)
+        history.append({'step': step, 'train_loss': loss})
+    
+    return params, history
+    pass
 
 # Step 155 - logging_and_validation_loss (not yet solved)
 # TODO: implement
