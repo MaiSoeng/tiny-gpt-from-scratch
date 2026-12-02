@@ -2091,8 +2091,20 @@ def apply_temperature(logits, temperature):
     return logits / temperature
     pass
 
-# Step 161 - top_k_filter (not yet solved)
-# TODO: implement
+# Step 161 - top_k_filter
+def top_k_filter(logits, k):
+    """Return logits with all but the top-k entries per row set to -inf."""
+    # TODO: keep only the top-k logits per row, replace the rest with -inf.
+    filtered = np.full_like(logits, -np.inf)
+    idx = min(k, logits.shape[1])
+    partition_idx = np.argpartition(logits, logits.shape[1]-idx, axis=1)
+    top_idx = partition_idx[:, -k:]
+
+    rows = np.arange(logits.shape[0])[:, None]
+    filtered[rows, top_idx] = logits[rows, top_idx]
+
+    return filtered
+    pass
 
 # Step 162 - softmax_to_probs (not yet solved)
 # TODO: implement
