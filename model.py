@@ -2120,8 +2120,15 @@ def sample_one_token(probs, rng):
     return rng.choice(probs.shape[1], p=probs[0])
     pass
 
-# Step 164 - append_token_to_sequence (not yet solved)
-# TODO: implement
+# Step 164 - append_token_to_sequence
+import numpy as np
+
+def append_token_to_sequence(context_ids, token_id):
+    """Append token_id as a new final column to context_ids of shape (1, T)."""
+    # TODO: return a (1, T+1) int array with token_id appended on the time axis
+    token_array = np.array([[token_id]])
+    return np.concatenate([context_ids, token_array], axis=1)
+    pass
 
 # Step 165 - generation_loop_for_n_steps (not yet solved)
 # TODO: implement
