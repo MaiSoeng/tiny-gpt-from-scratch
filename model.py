@@ -2084,8 +2084,12 @@ def take_last_position_logits(logits):
     return logits[:, -1, :]
     pass
 
-# Step 160 - apply_temperature (not yet solved)
-# TODO: implement
+# Step 160 - apply_temperature
+def apply_temperature(logits, temperature):
+    """Scale logits by 1/temperature before softmax sampling."""
+    # TODO: rescale logits by the temperature to sharpen or flatten sampling
+    return logits / temperature
+    pass
 
 # Step 161 - top_k_filter (not yet solved)
 # TODO: implement
