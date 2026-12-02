@@ -2052,8 +2052,15 @@ def logging_and_validation_loss(params, val_ids, block_size, batch_size, n_eval_
     return loss / n_eval_batches
     pass
 
-# Step 156 - encode_prompt (not yet solved)
-# TODO: implement
+# Step 156 - encode_prompt
+import numpy as np
+
+def encode_prompt(prompt, stoi):
+    """Encode a string prompt to an int ndarray of shape (1, T)."""
+    # TODO: convert prompt characters to ids via stoi and reshape to (1, T)
+    token_ids = encode_string(prompt, stoi)
+    return np.array(token_ids).reshape(1, len(token_ids))
+    pass
 
 # Step 157 - crop_context_to_block_size (not yet solved)
 # TODO: implement
