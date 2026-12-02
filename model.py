@@ -2033,8 +2033,24 @@ def wire_full_training_loop(params, train_ids, val_ids, block_size, batch_size, 
     return params, history
     pass
 
-# Step 155 - logging_and_validation_loss (not yet solved)
-# TODO: implement
+# Step 155 - logging_and_validation_loss
+def logging_and_validation_loss(params, val_ids, block_size, batch_size, n_eval_batches):
+    """Estimate validation cross-entropy loss by averaging over several batches."""
+    # TODO: sample n_eval_batches from val_ids and average the per-batch cross-entropy loss
+    rng = np.random.default_rng()
+    loss = 0
+
+    for batch in range(n_eval_batches):
+        X, Y = get_batch(val_ids, block_size, batch_size, rng)
+        logits, caches = full_model_forward(X, params)
+        logits_flat = logits.reshape(-1, logits.shape[-1])
+        targets_flat = Y.reshape(-1)
+        probs = stable_softmax_2d_rowwise(logits_flat)
+        batch_loss = cross_entropy_loss(probs, targets_flat)
+        loss += batch_loss
+    
+    return loss / n_eval_batches
+    pass
 
 # Step 156 - encode_prompt (not yet solved)
 # TODO: implement
