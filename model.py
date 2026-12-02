@@ -2126,8 +2126,7 @@ import numpy as np
 def append_token_to_sequence(context_ids, token_id):
     """Append token_id as a new final column to context_ids of shape (1, T)."""
     # TODO: return a (1, T+1) int array with token_id appended on the time axis
-    token_array = np.array([[token_id]])
-    return np.concatenate([context_ids, token_array], axis=1)
+    return np.append(context_ids, [[token_id]], axis=1)
     pass
 
 # Step 165 - generation_loop_for_n_steps (not yet solved)
