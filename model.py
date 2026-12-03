@@ -68,8 +68,6 @@ def decode_ids(ids, itos):
     pass
 
 # Step 8 - make_1d_array
-import numpy as np
-
 def make_1d_array(values):
     """Create a 1D NumPy array from a Python list of numbers."""
     # TODO: convert the input list into a 1D numpy ndarray
@@ -78,8 +76,6 @@ def make_1d_array(values):
     pass
 
 # Step 9 - get_array_shape
-import numpy as np
-
 def get_array_shape(arr):
     """Return the shape tuple of a NumPy array."""
     # TODO: return the shape of arr
@@ -88,8 +84,6 @@ def get_array_shape(arr):
     pass
 
 # Step 10 - get_array_dtype
-import numpy as np
-
 def get_array_dtype(arr):
     """Return the dtype of a NumPy array."""
     # TODO: return the dtype attribute of arr
@@ -97,8 +91,6 @@ def get_array_dtype(arr):
     pass
 
 # Step 11 - make_2d_zeros
-import numpy as np
-
 def make_2d_zeros(rows, cols):
     """Return a 2D NumPy array of zeros with shape (rows, cols)."""
     # TODO: allocate a (rows, cols) array of zeros and return it
@@ -107,8 +99,6 @@ def make_2d_zeros(rows, cols):
     pass
 
 # Step 12 - make_2d_random
-import numpy as np
-
 def make_2d_random(rows, cols, seed):
     """Return a (rows, cols) array of uniform floats in [0, 1) seeded by `seed`."""
     # TODO: build a seeded RNG and draw a (rows, cols) uniform sample in [0, 1).
@@ -126,8 +116,6 @@ def index_element(arr, i, j):
     pass
 
 # Step 14 - slice_row
-import numpy as np
-
 def slice_row(arr, i):
     """Return row i of a 2D array as a 1D view."""
     # TODO: return the i-th row of arr as a 1D array of shape (C,)
@@ -136,8 +124,6 @@ def slice_row(arr, i):
     pass
 
 # Step 15 - slice_column
-import numpy as np
-
 def slice_column(arr, j):
     """Return column j of a 2D array as a 1D array of length R."""
     # TODO: index into arr to extract the j-th column as a 1D array.
@@ -145,8 +131,6 @@ def slice_column(arr, j):
     pass
 
 # Step 16 - slice_subblock
-import numpy as np
-
 def slice_subblock(arr, r0, r1, c0, c1):
     """Return the sub-block arr[r0:r1, c0:c1] of a 2D array."""
     # TODO: return the rectangular sub-block of arr bounded by rows [r0,r1) and cols [c0,c1).
@@ -154,8 +138,6 @@ def slice_subblock(arr, r0, r1, c0, c1):
     pass
 
 # Step 17 - elementwise_add
-import numpy as np
-
 def elementwise_add(a, b):
     """Return the elementwise sum of two same-shape arrays."""
     # TODO: return a new array whose entries are the pairwise sums of a and b
@@ -163,8 +145,6 @@ def elementwise_add(a, b):
     pass
 
 # Step 18 - elementwise_multiply
-import numpy as np
-
 def elementwise_multiply(a, b):
     """Return the elementwise product of two same-shape arrays."""
     # TODO: compute the elementwise (Hadamard) product of a and b
@@ -172,8 +152,6 @@ def elementwise_multiply(a, b):
     pass
 
 # Step 19 - scalar_broadcast_add
-import numpy as np
-
 def scalar_broadcast_add(arr, scalar):
     """Return a new array equal to arr with scalar added to every element."""
     # TODO: add a Python scalar to every element of an array via broadcasting
@@ -181,8 +159,6 @@ def scalar_broadcast_add(arr, scalar):
     pass
 
 # Step 20 - vector_matrix_broadcast_add
-import numpy as np
-
 def vector_matrix_broadcast_add(matrix, vector):
     """Add a 1D vector to each row of a 2D matrix via broadcasting."""
     # TODO: return matrix + vector broadcast across rows
@@ -190,8 +166,6 @@ def vector_matrix_broadcast_add(matrix, vector):
     pass
 
 # Step 21 - array_exp
-import numpy as np
-
 def array_exp(arr):
     """Return the elementwise exponential of arr."""
     # TODO: apply elementwise exponential to arr and return the result
@@ -199,8 +173,6 @@ def array_exp(arr):
     pass
 
 # Step 22 - array_log
-import numpy as np
-
 def array_log(arr):
     """Return the elementwise natural log of arr (assumes arr > 0)."""
     # TODO: apply elementwise natural log to arr and return the result
@@ -208,8 +180,6 @@ def array_log(arr):
     pass
 
 # Step 23 - sum_all
-import numpy as np
-
 def sum_all(arr):
     """Return the sum of every element of arr as a scalar."""
     # TODO: collapse every element of arr into a single scalar total
@@ -217,8 +187,6 @@ def sum_all(arr):
     pass
 
 # Step 24 - sum_axis0
-import numpy as np
-
 def sum_axis0(arr):
     """Sum a 2D array along axis 0, collapsing rows into a 1D vector of column sums."""
     # TODO: reduce the row dimension of arr so the result has shape (C,).
@@ -226,8 +194,6 @@ def sum_axis0(arr):
     pass
 
 # Step 25 - sum_axis1
-import numpy as np
-
 def sum_axis1(arr):
     """Sum a 2D array along axis 1, returning a 1D array of row sums."""
     # TODO: collapse the column dimension by summing each row
@@ -235,8 +201,6 @@ def sum_axis1(arr):
     pass
 
 # Step 26 - max_along_axis
-import numpy as np
-
 def max_along_axis(arr, axis):
     """Return the maximum of arr along the given axis, with that axis removed."""
     # TODO: compute the maximum value of arr along the given axis
@@ -244,8 +208,6 @@ def max_along_axis(arr, axis):
     pass
 
 # Step 27 - matmul
-import numpy as np
-
 def matmul(a, b):
     """Return the matrix product a @ b for 2D arrays a (M,K) and b (K,N)."""
     # TODO: compute the matrix product of a and b
@@ -260,8 +222,6 @@ def transpose_matrix(arr):
     pass
 
 # Step 29 - sum_keepdims
-import numpy as np
-
 def sum_keepdims(arr, axis):
     """Sum along `axis` while keeping that dimension as size 1."""
     # TODO: sum along the given axis preserving the reduced dim as size 1
@@ -269,8 +229,6 @@ def sum_keepdims(arr, axis):
     pass
 
 # Step 30 - naive_softmax_1d
-import numpy as np
-
 def naive_softmax_1d(logits):
     """Compute softmax of a 1D logits vector via the direct exp/sum formula."""
     # TODO: exponentiate the logits, then divide by their total sum
@@ -294,8 +252,6 @@ def softmax_overflow_demo(large_value):
     pass
 
 # Step 32 - stable_softmax_1d
-import numpy as np
-
 def stable_softmax_1d(logits):
     """Numerically stable softmax over a 1D logits vector."""
     # TODO: subtract the max before exponentiating, then normalize.
@@ -304,8 +260,6 @@ def stable_softmax_1d(logits):
     pass
 
 # Step 33 - stable_softmax_2d_rowwise
-import numpy as np
-
 def stable_softmax_2d_rowwise(logits):
     """Row-wise numerically stable softmax of a 2D logits array."""
     # TODO: turn each row of logits into a probability distribution without overflowing
@@ -362,8 +316,6 @@ def pick_block_size(default_size):
     pass
 
 # Step 39 - slice_x_at_offset
-import numpy as np
-
 def slice_x_at_offset(data, i, block_size):
     """Return the input window data[i : i + block_size]."""
     # TODO: extract a single input window of length block_size starting at index i
@@ -371,8 +323,6 @@ def slice_x_at_offset(data, i, block_size):
     pass
 
 # Step 40 - slice_y_at_offset
-import numpy as np
-
 def slice_y_at_offset(data, i, block_size):
     """Return the target window of length block_size starting at i+1."""
     # TODO: extract the target window Y = data[i+1 : i+1+block_size] shifted by one.
@@ -391,8 +341,6 @@ def sample_random_batch_offsets(data_len, block_size, batch_size, rng):
     pass
 
 # Step 42 - stack_x_batch
-import numpy as np
-
 def stack_x_batch(data, offsets, block_size):
     """Stack per-offset X windows into a 2D batch matrix of shape (B, block_size)."""
     # TODO: for each offset, take a length-block_size slice of data and stack them as rows
@@ -403,8 +351,6 @@ def stack_x_batch(data, offsets, block_size):
     pass
 
 # Step 43 - stack_y_batch
-import numpy as np
-
 def stack_y_batch(data, offsets, block_size):
     """Stack per-offset Y windows into a 2D (B, block_size) target matrix."""
     # TODO: for each offset, take the length-block_size slice starting at i+1 and stack rows
@@ -424,8 +370,6 @@ def get_batch(data, block_size, batch_size, rng):
     pass
 
 # Step 45 - allocate_count_matrix
-import numpy as np
-
 def allocate_count_matrix(vocab_size):
     """Allocate a (V, V) integer zero matrix for bigram counts."""
     # TODO: return a (vocab_size, vocab_size) integer array of zeros.
@@ -434,8 +378,6 @@ def allocate_count_matrix(vocab_size):
     pass
 
 # Step 46 - loop_fill_counts
-import numpy as np
-
 def loop_fill_counts(n_matrix, data):
     """Increment n_matrix[curr, next] for every consecutive pair in data."""
     # TODO: walk consecutive (current, next) pairs in data and add 1 to the matching cell
@@ -448,8 +390,6 @@ def loop_fill_counts(n_matrix, data):
     pass
 
 # Step 47 - vectorize_counts_add_at
-import numpy as np
-
 def vectorize_counts_add_at(vocab_size, data):
     """Build (V, V) bigram counts from a 1D id array using vectorized scatter-add."""
     # TODO: allocate counts, then scatter-add 1 at each (data[:-1], data[1:]) pair
@@ -459,8 +399,6 @@ def vectorize_counts_add_at(vocab_size, data):
     pass
 
 # Step 48 - add_one_smoothing
-import numpy as np
-
 def add_one_smoothing(n_matrix):
     """Return n_matrix with every entry incremented by 1 (Laplace smoothing)."""
     # TODO: apply +1 Laplace smoothing to the bigram count matrix
@@ -541,8 +479,6 @@ def average_nll(p_matrix, data):
     pass
 
 # Step 57 - initialize_w_random
-import numpy as np
-
 def initialize_w_random(vocab_size, rng):
     """Return a (vocab_size, vocab_size) float64 matrix of N(0,1) samples drawn from rng."""
     # TODO: sample a (vocab_size, vocab_size) array of standard normal values using rng
@@ -550,8 +486,6 @@ def initialize_w_random(vocab_size, rng):
     pass
 
 # Step 58 - scale_w_small
-import numpy as np
-
 def scale_w_small(w_matrix, scale):
     """Return w_matrix scaled by the given small factor."""
     # TODO: return a new array equal to w_matrix multiplied by scale
@@ -559,8 +493,6 @@ def scale_w_small(w_matrix, scale):
     pass
 
 # Step 59 - one_hot_encode_batch
-import numpy as np
-
 def one_hot_encode_batch(ids, vocab_size):
     """Convert a 1D array of token ids into a (N, vocab_size) one-hot matrix."""
     # TODO: allocate an (N, vocab_size) zero matrix and set one 1 per row at ids[i]
@@ -580,8 +512,6 @@ def forward_logits_onehot(onehot, w_matrix):
     pass
 
 # Step 61 - observe_lookup_equivalence
-import numpy as np
-
 def observe_lookup_equivalence(w, ids):
     """Show that one-hot @ W equals W[ids] for a small example.
     Returns a dict with keys 'onehot_result' and 'index_result'.
@@ -621,8 +551,6 @@ def gather_correct_token_probs(probs, targets):
     pass
 
 # Step 65 - cross_entropy_loss
-import numpy as np
-
 def cross_entropy_loss(probs, targets):
     """Mean negative log-likelihood over a batch."""
     # TODO: gather correct-token probs, take log, average the negatives
@@ -645,11 +573,10 @@ def derive_dlogits_on_paper():
 
 # Step 67 - compute_dlogits
 def compute_dlogits(probs, targets):
-    """Gradient of mean cross-entropy w.r.t. logits. probs: (B,V), targets: (B,)."""
-    # TODO: return dL/dlogits of shape (B, V) averaged over the batch.
-    one_hot = one_hot_encode_batch(targets, probs.shape[1])
-    return (probs - one_hot) / len(targets)
-    pass
+    """Gradient of mean cross-entropy for flat logits and targets."""
+    grad = probs.copy()
+    grad[np.arange(len(targets)), targets] -= 1
+    return grad / len(targets)
 
 # Step 68 - derive_dw_on_paper
 def derive_dw_on_paper():
@@ -663,8 +590,6 @@ Implementation: scatter-add dlogits rows into dW at indices ids."""
     # TODO: return a fixed multi-line string describing the scatter-add gradient.
 
 # Step 69 - compute_dw_scatter_add
-import numpy as np
-
 def compute_dw_scatter_add(ids, dlogits, vocab_size):
     """Scatter-add dlogits rows into dW at positions given by ids."""
     # TODO: build a (vocab_size, vocab_size) dW and accumulate dlogits[b] into row ids[b].
@@ -674,8 +599,6 @@ def compute_dw_scatter_add(ids, dlogits, vocab_size):
     pass
 
 # Step 70 - sgd_update_w
-import numpy as np
-
 def sgd_update_w(w, dw, learning_rate):
     """Apply one SGD step: return w - learning_rate * dw as a new array."""
     # TODO: subtract the scaled gradient from the weights and return the new matrix
@@ -783,26 +706,13 @@ def derive_linear_dw_on_paper():
 
 # Step 77 - linear_backward_dx
 def linear_backward_dx(dy, cache):
-    # TODO: compute the gradient of the loss w.r.t. the linear layer input X given dy and cache
-    x = cache['x']
-    w = cache['w']
-    y = matmul(x, w)
-    wT = transpose_matrix(w)
-    dx = matmul(dy, wT)
-    return dx
-    pass
+    return dy @ cache['w'].T
 
 # Step 78 - linear_backward_dw
 def linear_backward_dw(dy, cache):
-    """Return dL/dW for a linear layer Y = X @ W."""
-    # TODO: compute the weight gradient using x from cache and the upstream dy
+    """Sum every batch and position contribution to the weight gradient."""
     x = cache['x']
-    w = cache['w']
-    y = matmul(x, w)
-    xT = transpose_matrix(x)
-    dw = matmul(xT, dy)
-    return dw
-    pass
+    return x.reshape(-1, x.shape[-1]).T @ dy.reshape(-1, dy.shape[-1])
 
 # Step 79 - bias_add_forward
 def bias_add_forward(x, b):
@@ -854,8 +764,6 @@ def softmax_cross_entropy_backward(probs, targets):
     pass
 
 # Step 84 - layernorm_forward_mean
-import numpy as np
-
 def layernorm_forward_mean(x):
     """Return the per-row mean of x with shape (B, 1)."""
     # TODO: compute the per-row mean of x, preserving the reduced axis as size 1
@@ -863,8 +771,6 @@ def layernorm_forward_mean(x):
     pass
 
 # Step 85 - layernorm_forward_variance
-import numpy as np
-
 def layernorm_forward_variance(x, mean):
     """Compute the per-row (biased) variance of x given its per-row mean.
 
@@ -881,8 +787,6 @@ def layernorm_forward_variance(x, mean):
     pass
 
 # Step 86 - layernorm_forward_normalize
-import numpy as np
-
 def layernorm_forward_normalize(x, mean, var, eps):
     """Normalize each row of x to zero mean and unit variance."""
     # TODO: subtract the per-row mean and divide by sqrt(var + eps)
@@ -906,8 +810,6 @@ def layernorm_forward_affine(x, gamma, beta, eps):
     pass
 
 # Step 88 - layernorm_backward_subtract_mean
-import numpy as np
-
 def layernorm_backward_subtract_mean(dy, cache):
     """Gradient through y = x - mean(x, axis=1, keepdims=True).
 
@@ -930,36 +832,19 @@ def layernorm_backward_divide_std(dy, cache):
     pass
 
 # Step 90 - layernorm_backward_full
-import numpy as np
-
 def layernorm_backward_full(dy, cache):
-    """Full LayerNorm backward. Return {'dx', 'dgamma', 'dbeta'}."""
-    # TODO: chain rule back through affine, divide-by-std, and subtract-mean.
-    # get value from previous steps
+    """Differentiate LayerNorm along its last axis."""
     x_hat = cache['x_hat']
-    gamma = cache['gamma']
-    var = cache['var']
-    eps = cache['eps']
-    
-    # calculate the value
-    std = np.sqrt(var + eps).reshape(-1, 1)
-    g = dy * gamma
-    D = dy.shape[1]
-
-    dbeta = np.sum(dy, axis=0)
-    dgamma = np.sum(dy * x_hat, axis=0)
-
-    sum_g = np.sum(g, axis=1, keepdims=True)
-    sum_x_hat_g = np.sum(g * x_hat, axis=1, keepdims=True)
-    dx = (D * g - sum_g - x_hat * sum_x_hat_g) / (D * std)
-
+    g = dy * cache['gamma']
+    std = np.sqrt(cache['var'] + cache['eps'])
+    dx = (g - g.mean(axis=-1, keepdims=True)
+          - x_hat * (g * x_hat).mean(axis=-1, keepdims=True)) / std
+    batch_axes = tuple(range(dy.ndim - 1))
     return {
         'dx': dx,
-        'dbeta': dbeta,
-        'dgamma': dgamma
+        'dgamma': (dy * x_hat).sum(axis=batch_axes),
+        'dbeta': dy.sum(axis=batch_axes),
     }
-
-    pass
 
 # Step 91 - layernorm_backward_implementation
 def layernorm_backward_implementation(d_out, cache):
@@ -994,14 +879,12 @@ def token_embedding_forward(token_ids, embedding_matrix):
     pass
 
 # Step 94 - token_embedding_backward
-import numpy as np
-
 def token_embedding_backward(d_out, cache):
     # TODO: scatter-add d_out into a (vocab_size, d_model) dE using cache['token_ids'].
     token_ids = cache['token_ids']
     vocab = cache['vocab_size']
     d_model = d_out.shape[-1]
-    dE = np.zeros((vocab, d_model))
+    dE = np.zeros((vocab, d_model), dtype=d_out.dtype)
     
     np.add.at(dE, token_ids, d_out)
     return dE
@@ -1017,8 +900,6 @@ def create_positional_embedding(block_size, d_model, scale=0.02):
     pass
 
 # Step 96 - slice_positional_embedding
-import numpy as np
-
 def slice_positional_embedding(positional_matrix, seq_len):
     """Return the first seq_len rows of the positional embedding matrix."""
     # TODO: return the leading seq_len rows of positional_matrix as a (seq_len, d_model) array.
@@ -1057,8 +938,6 @@ def create_qkv_projections(d_model, d_head, scale=0.02):
     pass
 
 # Step 100 - compute_query
-import numpy as np
-
 def compute_query(x, w_q):
     """Project x (B, T, d_model) into queries Q (B, T, d_head) using w_q."""
     # TODO: project x into the query space using w_q
@@ -1079,8 +958,6 @@ def compute_value(x, w_v):
     pass
 
 # Step 103 - compute_attention_scores
-import numpy as np
-
 def compute_attention_scores(q, k):
     """Return raw attention scores Q @ K^T with shape (B, T, T)."""
     # TODO: compute raw attention scores Q @ K^T per batch element
@@ -1089,8 +966,6 @@ def compute_attention_scores(q, k):
     pass
 
 # Step 104 - scale_attention_scores
-import numpy as np
-
 def scale_attention_scores(scores, d_head):
     """Rescale (B, T, T) attention scores by a function of d_head."""
     # TODO: rescale the scores so their variance does not grow with d_head.
@@ -1098,8 +973,6 @@ def scale_attention_scores(scores, d_head):
     pass
 
 # Step 105 - build_causal_mask
-import numpy as np
-
 def build_causal_mask(seq_len):
     """Return a (seq_len, seq_len) boolean lower-triangular mask."""
     # TODO: build a (T, T) boolean mask where True marks allowed (query, key) pairs
@@ -1108,8 +981,6 @@ def build_causal_mask(seq_len):
     pass
 
 # Step 106 - apply_causal_mask
-import numpy as np
-
 def apply_causal_mask(scaled_scores, causal_mask):
     """Replace future positions in scaled_scores with -inf using causal_mask."""
     # TODO: return a (B,T,T) array where positions with causal_mask False are -inf...
@@ -1117,8 +988,6 @@ def apply_causal_mask(scaled_scores, causal_mask):
     pass
 
 # Step 107 - softmax_attention_weights
-import numpy as np
-
 def softmax_attention_weights(masked_scores):
     """Row-wise stable softmax over the last axis of (B, T, T) scores."""
     # TODO: apply numerically stable softmax along the last axis of masked_scores
@@ -1130,8 +999,6 @@ def softmax_attention_weights(masked_scores):
     pass
 
 # Step 108 - attention_weighted_values
-import numpy as np
-
 def attention_weighted_values(attn, v):
     """Combine attention weights with values: out = attn @ V.
 
@@ -1144,8 +1011,6 @@ def attention_weighted_values(attn, v):
     pass
 
 # Step 109 - apply_output_projection
-import numpy as np
-
 def apply_output_projection(attn_out, w_o):
     """Project attention output (B,T,d_head) through Wo (d_head,d_model)."""
     # TODO: return attn_out projected through w_o to shape (B, T, d_model)
@@ -1169,33 +1034,16 @@ def output_projection_backward(d_proj, cache):
     pass
 
 # Step 111 - attention_value_backward
-import numpy as np
-
 def attention_value_backward(d_attn_out, cache):
-    """Backprop through out = attn @ V.
-
-    d_attn_out: (B, T, d_head) upstream gradient w.r.t. attention output.
-    cache: dict with 'attn' of shape (B, T, T) and 'v' of shape (B, T, d_head).
-    Returns dict with 'd_attn' (B, T, T) and 'd_v' (B, T, d_head).
-    """
-    # TODO: backprop through out = attn @ V to obtain gradients for attn and V.
+    """Backpropagate through attention weights @ values for any batch shape."""
     attn = cache['attn']
     v = cache['v']
-
-    trans_v = np.transpose(v, (0, 2, 1))
-    d_attn = d_attn_out @ trans_v
-    trans_attn = np.transpose(attn, (0, 2, 1))
-    d_v = trans_attn @ d_attn_out 
-
     return {
-        'd_attn': d_attn,
-        'd_v': d_v
+        'd_attn': d_attn_out @ np.swapaxes(v, -1, -2),
+        'd_v': np.swapaxes(attn, -1, -2) @ d_attn_out,
     }
-    pass
 
 # Step 112 - masked_softmax_backward
-import numpy as np
-
 def masked_softmax_backward(d_attn, cache):
     """Backprop through the masked row-wise softmax.
 
@@ -1215,8 +1063,6 @@ def masked_softmax_backward(d_attn, cache):
     pass
 
 # Step 113 - scale_scores_backward
-import numpy as np
-
 def scale_scores_backward(d_scaled_scores, d_head):
     """Backprop through the 1/sqrt(d_head) attention score scaling."""
     # TODO: propagate d_scaled_scores back through the sqrt(d_head) scaling
@@ -1224,8 +1070,6 @@ def scale_scores_backward(d_scaled_scores, d_head):
     pass
 
 # Step 114 - qk_scores_backward
-import numpy as np
-
 def qk_scores_backward(d_scores, cache):
     """Backprop through scores = Q @ K^T.
 
@@ -1278,10 +1122,9 @@ def qkv_projection_backward(d_q, d_k, d_v, cache):
 def choose_attention_head_config(d_model, n_heads):
     """Return a config dict {'n_heads', 'd_head', 'd_model'} for multi-head attention."""
     # TODO: split d_model into n_heads equal-sized d_head chunks and return the config dict
-    if d_model % n_heads == 0:
-        d_head = int(d_model / n_heads)
-    else:
-        raise(ValueError)
+    if d_model < 1 or n_heads < 1 or d_model % n_heads:
+        raise ValueError('d_model must be positive and divisible by n_heads')
+    d_head = d_model // n_heads
 
     return {
         'n_heads': n_heads,
@@ -1291,33 +1134,21 @@ def choose_attention_head_config(d_model, n_heads):
     pass
 
 # Step 117 - create_multihead_qkv_projections
-def create_multihead_qkv_projections(d_model, scale=0.02):
-    """Initialize Wq, Wk, Wv as (d_model, d_model) matrices for multi-head attention."""
-    # TODO: build a dict with keys 'Wq', 'Wk', 'Wv', each a scaled (d_model, d_model) random matrix
-    Wq_ori = make_2d_random(d_model, d_model, 0)
-    Wk_ori = make_2d_random(d_model, d_model, 1)
-    Wv_ori = make_2d_random(d_model, d_model, 2)
-
+def create_multihead_qkv_projections(d_model, scale=0.02, *, rng=None, dtype=np.float64):
+    """Initialize independent query, key and value projections."""
+    rng = np.random if rng is None else rng
     return {
-        'Wq': scale_w_small(Wq_ori, scale),
-        'Wk': scale_w_small(Wk_ori, scale),
-        'Wv': scale_w_small(Wv_ori, scale)
+        name: rng.standard_normal((d_model, d_model)).astype(dtype) * scale
+        for name in ('Wq', 'Wk', 'Wv')
     }
 
-
-    pass
-
 # Step 118 - create_multihead_output_projection
-def create_multihead_output_projection(d_model, scale=0.02):
-    """Initialize Wo of shape (d_model, d_model) for multi-head attention output projection."""
-    # TODO: build a (d_model, d_model) random matrix and scale it down by `scale`.
-    Wo_ori = make_2d_random(d_model, d_model, 0)
-    return scale_w_small(Wo_ori, scale)
-    pass
+def create_multihead_output_projection(d_model, scale=0.02, *, rng=None, dtype=np.float64):
+    """Initialize the output projection of multi-head attention."""
+    rng = np.random if rng is None else rng
+    return rng.standard_normal((d_model, d_model)).astype(dtype) * scale
 
 # Step 119 - reshape_to_heads
-import numpy as np
-
 def reshape_to_heads(x, n_heads, d_head):
     """Reshape (B, T, d_model) into (B, T, n_heads, d_head)."""
     # TODO: split the last dimension of x into n_heads chunks of size d_head
@@ -1328,8 +1159,6 @@ def reshape_to_heads(x, n_heads, d_head):
     pass
 
 # Step 120 - transpose_heads_to_front
-import numpy as np
-
 def transpose_heads_to_front(x_heads):
     """Transpose (B, T, n_heads, d_head) to (B, n_heads, T, d_head)."""
     # TODO: move the heads axis in front of the time axis
@@ -1343,8 +1172,6 @@ def get_multihead_n_heads(config):
     pass
 
 # Step 122 - get_multihead_sequence_length
-import numpy as np
-
 def get_multihead_sequence_length(x):
     """Return T from x of shape (B, T, d_model)."""
     # TODO: return the sequence length T from the (B, T, d_model) tensor.
@@ -1378,8 +1205,6 @@ def multihead_masked_softmax_scores(scores, mask):
     pass
 
 # Step 125 - multihead_weighted_sum
-import numpy as np
-
 def multihead_weighted_sum(weights, v_heads):
     """Compute per-head attention output as weights @ V across all heads."""
     # TODO: combine attention weights with values across heads
@@ -1401,8 +1226,6 @@ def get_multihead_output_sequence_length(x_heads_back):
     pass
 
 # Step 128 - merge_heads_to_d_model
-import numpy as np
-
 def merge_heads_to_d_model(x_heads_back):
     """Reshape (B, T, n_heads, d_head) into (B, T, d_model)."""
     # TODO: collapse the last two axes into a single d_model axis
@@ -1574,7 +1397,7 @@ def transformer_block_forward(x, block_params):
         'attn_branch' and 'ffn_branch'.
     """
     # TODO: compose pre-LN attention sublayer then pre-LN FFN sublayer with residuals
-    B, T, d_model = x.shape
+    _, T, d_model = x.shape
     
     # Attention layer
     def attn_layer(x, attn_params):
@@ -1597,12 +1420,12 @@ def transformer_block_forward(x, block_params):
         mask = build_causal_mask(T)
 
         # calculate scores
-        scores = (q @ np.swapaxes(k, -1, -2)) / np.sqrt(d_head)
+        scores = (q @ np.swapaxes(k, -1, -2)) / np.sqrt(d_head).astype(x.dtype)
         # calculate the masked softmax scores
-        scores = multihead_masked_softmax_scores(scores, mask)
-        # calculate per head attention, transpose the last two axes, merge the last two axes
-        scores = merge_heads_to_d_model(transpose_heads_to_back(multihead_weighted_sum(scores, v)))
-        y = multihead_output_projection_forward(scores, attn_params['Wo'], attn_params['bo'])['out']
+        weights = multihead_masked_softmax_scores(scores, mask)
+        heads = multihead_weighted_sum(weights, v)
+        merged = merge_heads_to_d_model(transpose_heads_to_back(heads))
+        y = multihead_output_projection_forward(merged, attn_params['Wo'], attn_params['bo'])['out']
 
         return {
             'y': y,
@@ -1615,17 +1438,18 @@ def transformer_block_forward(x, block_params):
                 'Wk': Wk,
                 'Wv': Wv,
                 'Wo': attn_params['Wo'],
-                'merged': scores,
+                'merged': merged,
+                'weights': weights,
                 'mask': mask,
-                'scale': np.sqrt(d_head)
+                'scale': np.sqrt(d_head).astype(x.dtype)
             }
         }
     
     # FFN layer
     def ffn_layer(x, ffn_params):
         # get parameters
-        w1 = ffn_params['w1']
-        w2 = ffn_params['w2']
+        w1 = ffn_params['w1' if 'w1' in ffn_params else 'W1']
+        w2 = ffn_params['w2' if 'w2' in ffn_params else 'W2']
         b1 = ffn_params['b1']
         b2 = ffn_params['b2']
 
@@ -1664,92 +1488,77 @@ def transformer_block_forward(x, block_params):
     pass
 
 # Step 139 - transformer_block_backward
-def transformer_block_backward(d_y, cache, block_params):
-    """Backward pass for a pre-LN Transformer block.
-
-    Args:
-        d_y: upstream gradient w.r.t. block output, shape (B, T, D).
-        cache: dict from transformer_block_forward, with keys 'attn_branch' and 'ffn_branch'.
-        block_params: nested dict with keys 'ln1', 'attn', 'ln2', 'ffn'.
-
-    Returns:
-        (d_x, grads) where d_x has shape (B, T, D) and grads is a nested dict
-        with keys 'ln1', 'ln2', 'attn', 'ffn' mirroring block_params.
-    """
-    # Tip: recover x from cache['attn_branch']['x'] and call _complete_block_cache(x, block_params)
-    # to guarantee every field the backward helpers need is present, no matter what the forward saved.
-    # TODO: reverse the FFN branch then the attention branch, summing residual + sublayer gradients
-    
-    # get parameters and branches from previous steps 
-    x = cache['attn_branch']['x']
-    block_cache = _complete_block_cache(x, block_params)
-
-    # do the ffn backward process
-    d_ln2, ffn_grads = _ffn_sublayer_backward(d_y, block_cache['ffn_branch']['sublayer_cache'], block_params['ffn'])
-    d_ffn_out, d_gamma_ffn, d_beta_ffn = layernorm_backward_affine(d_ln2, block_cache['ffn_branch']['ln_cache'])
-    d_ffn_out = d_y + d_ffn_out
-
-    # do the attn backward process
-    d_ln1, attn_grads = _attn_sublayer_backward(d_ffn_out, block_cache['attn_branch']['sublayer_cache'], block_params['attn'])
-    d_x, d_gamma_attn, d_beta_attn = layernorm_backward_affine(d_ln1, block_cache['attn_branch']['ln_cache'])
-    d_x = d_x + d_ffn_out
-
-    return d_x, {
-        'ln1': {'gamma': d_gamma_attn, 'beta': d_beta_attn},
-        'ln2': {'gamma': d_gamma_ffn, 'beta': d_beta_ffn},
-        'attn': attn_grads,
-        'ffn': ffn_grads
+def _attention_backward(d_out, cache):
+    projected = output_projection_backward(
+        d_out, {'attn_out': cache['merged'], 'w_o': cache['Wo']},
+    )
+    d_heads = multihead_reshape_transpose_backward(projected['d_attn_out'], {
+        'n_heads': cache['q'].shape[1],
+        'd_head': cache['q'].shape[-1],
+    })
+    values = attention_value_backward(d_heads, {'attn': cache['weights'], 'v': cache['v']})
+    d_scores = masked_softmax_backward(values['d_attn'], {
+        'attn': cache['weights'], 'causal_mask': cache['mask'],
+    })
+    qk = qk_scores_backward(d_scores / cache['scale'], cache)
+    d_q, d_k, d_v = (
+        merge_heads_to_d_model(transpose_heads_to_back(heads))
+        for heads in (qk['d_q'], qk['d_k'], values['d_v'])
+    )
+    qkv = qkv_projection_backward(d_q, d_k, d_v, {
+        'x': cache['x'], 'w_q': cache['Wq'], 'w_k': cache['Wk'], 'w_v': cache['Wv'],
+    })
+    return qkv['dx'], {
+        'Wq': qkv['dw_q'], 'Wk': qkv['dw_k'], 'Wv': qkv['dw_v'],
+        'Wo': projected['dw_o'], 'bo': d_out.sum(axis=(0, 1)),
     }
 
-    pass
+
+def transformer_block_backward(d_y, cache, block_params):
+    """Reverse the two pre-LayerNorm branches and their residual connections."""
+    ffn = cache['ffn_branch']
+    ffn_grad = ffn_backward(d_y, ffn['sublayer_cache'])
+    ln2_grad = layernorm_backward_full(ffn_grad['dx'], ffn['ln_cache'])
+    d_attn_out = d_y + ln2_grad['dx']
+
+    attn = cache['attn_branch']
+    d_ln1, attn_grad = _attention_backward(d_attn_out, attn['sublayer_cache'])
+    ln1_grad = layernorm_backward_full(d_ln1, attn['ln_cache'])
+
+    w1 = 'w1' if 'w1' in block_params['ffn'] else 'W1'
+    w2 = 'w2' if 'w2' in block_params['ffn'] else 'W2'
+    return d_attn_out + ln1_grad['dx'], {
+        'ln1': {'gamma': ln1_grad['dgamma'], 'beta': ln1_grad['dbeta']},
+        'ln2': {'gamma': ln2_grad['dgamma'], 'beta': ln2_grad['dbeta']},
+        'attn': attn_grad,
+        'ffn': {w1: ffn_grad['dw1'], w2: ffn_grad['dw2'],
+                'b1': ffn_grad['db1'], 'b2': ffn_grad['db2']},
+    }
 
 # Step 140 - stack_transformer_blocks
-import numpy as np
-
-def stack_transformer_blocks(n_layers, d_model, n_heads, d_ff):
-    """Build a list of n_layers Transformer block parameter dicts.
-
-    Each block dict has keys 'ln1', 'attn', 'ln2', 'ffn'.
-    """
-    # TODO: create n_layers initialized block parameter dicts and return them as a list
-    params_stack = []
+def stack_transformer_blocks(n_layers, d_model, n_heads, d_ff, *, rng=None, dtype=np.float64):
+    """Build independently initialized pre-LayerNorm Transformer blocks."""
+    choose_attention_head_config(d_model, n_heads)
+    rng = np.random if rng is None else rng
+    blocks = []
     for _ in range(n_layers):
-        # initialize parameters (pre-attention LayerNorm)
-        params = {}
-        gamma1 = np.ones(d_model)
-        beta1 = np.zeros(d_model)
-
-        # attention layer
-        attn_dict = create_multihead_qkv_projections(d_model, scale=0.02)
-        Wo = create_multihead_output_projection(d_model, scale=0.02)
-        bo = np.zeros(d_model)
-        attn_dict['Wo'] = Wo
-        attn_dict['bo'] = bo
-
-        # pre-FFN LayerNorm
-        gamma2 = np.ones(d_model)
-        beta2 = np.zeros(d_model)
-
-        # FFN layer
-        W1_ori = make_2d_random(d_model, d_ff, 0)
-        W1 = scale_w_small(W1_ori, scale=0.02)
-        W2_ori = make_2d_random(d_ff, d_model, 0)
-        W2 = scale_w_small(W2_ori, scale=0.02)
-        b1 = np.zeros(d_ff)
-        b2 = np.zeros(d_model)
-
-        params['ln1'] = {'gamma': gamma1, 'beta': beta1}
-        params['ln2'] = {'gamma': gamma2, 'beta': beta2}
-        params['attn'] = attn_dict
-        params['ffn'] = {'W1': W1, 'W2': W2, 'b1': b1, 'b2': b2}
-        params_stack.append(params)
-
-    return params_stack
-
-
-
-        
-    pass
+        attention = create_multihead_qkv_projections(d_model, rng=rng, dtype=dtype)
+        attention.update(
+            Wo=create_multihead_output_projection(d_model, rng=rng, dtype=dtype),
+            bo=np.zeros(d_model, dtype=dtype),
+            n_heads=n_heads,
+        )
+        blocks.append({
+            'ln1': {'gamma': np.ones(d_model, dtype=dtype), 'beta': np.zeros(d_model, dtype=dtype)},
+            'ln2': {'gamma': np.ones(d_model, dtype=dtype), 'beta': np.zeros(d_model, dtype=dtype)},
+            'attn': attention,
+            'ffn': {
+                'W1': rng.standard_normal((d_model, d_ff)).astype(dtype) * 0.02,
+                'W2': rng.standard_normal((d_ff, d_model)).astype(dtype) * 0.02,
+                'b1': np.zeros(d_ff, dtype=dtype), 'b2': np.zeros(d_model, dtype=dtype),
+            },
+        })
+    return blocks
 
 # Step 141 - forward_through_all_blocks
 def forward_through_all_blocks(x, blocks):
@@ -1793,24 +1602,9 @@ def backward_through_all_blocks(d_y, caches, blocks):
 
 # Step 143 - final_layernorm_forward
 def final_layernorm_forward(x, gamma, beta):
-    """Apply LayerNorm to a (B, T, d_model) tensor with affine params gamma, beta.
-
-    Returns (y, cache) where cache has keys 'x', 'mean', 'var', 'x_hat', 'gamma'.
-    """
-    # TODO: normalize each (b, t) position across the d_model channels, then apply gamma/beta.
-    x_flat = x.reshape(-1, x.shape[-1])
-    layernorm_cache = layernorm_forward_affine(x_flat, gamma, beta, eps=1e-5)
-    y_flat = layernorm_cache['y']
-    
-    # reshape the result
-    y = y_flat.reshape(x.shape)
-    layernorm_cache['cache']['x'] =  layernorm_cache['cache']['x'].reshape(x.shape)
-    layernorm_cache['cache']['x_hat'] =  layernorm_cache['cache']['x_hat'].reshape(x.shape)
-    layernorm_cache['cache']['mean'] =  layernorm_cache['cache']['mean'].reshape(x.shape[0], x.shape[1], 1)
-    layernorm_cache['cache']['var'] =  layernorm_cache['cache']['var'].reshape(x.shape[0], x.shape[1], 1)
-
-    return y, layernorm_cache['cache']
-    pass
+    """Apply LayerNorm across the channels of each token."""
+    result = layernorm_forward_affine(x, gamma, beta, eps=1e-5)
+    return result['y'], result['cache']
 
 # Step 144 - lm_head_linear_forward
 def lm_head_linear_forward(x, w_lm, b_lm):
@@ -1858,59 +1652,28 @@ def full_model_forward(x_ids, model_params):
 
 # Step 146 - full_model_backward
 def full_model_backward(d_logits, caches, model_params):
-    """Propagate d_logits back through LM head, final LN, blocks, and embeddings.
-
-    Args:
-        d_logits: (B, T, V) gradient w.r.t. the model output
-        caches: nested dict from full_model_forward with keys
-                'emb', 'blocks', 'ln_f', 'lm_head'
-        model_params: nested dict matching the forward's parameter tree
-
-    Returns:
-        grads: nested dict mirroring model_params with keys
-               'tok_emb', 'pos_emb', 'blocks', 'ln_f': {'gamma', 'beta'},
-               'lm_head': {'w_lm', 'b_lm'}
-    """
-    # TODO: walk the forward chain in reverse, returning a grads tree shaped like model_params
-    # grads = {}
-    # calculate dw_lm, db and dz
-    x = caches['lm_head']['x']
-    dw_lm = np.einsum("btd,btv -> dv", x, d_logits)
-    db_lm = np.sum(d_logits, axis = (0, 1))
-    dz = d_logits @ caches['lm_head']['w_lm'].T
-
-    # LN layer
-    caches['ln_f']['eps'] = 1e-5
-    dz_flat = dz.reshape(-1, dz.shape[-1])
-    caches['ln_f']['x_hat'] = caches['ln_f']['x_hat'].reshape(dz_flat.shape)
-    layernorm_dict = layernorm_backward_full(dz_flat, caches['ln_f'])
-
-    # Transformer backward layer
-    d_ln_flat = layernorm_dict['dx']
-    d_ln = d_ln_flat.reshape(dz.shape)
-    d_emb, grads_list = backward_through_all_blocks(d_ln, caches['blocks'], model_params['blocks'])
-
-    # split the embeddings
-    d_emb_dict = embedding_sum_backward(d_emb)
-    d_tok_emb = token_embedding_backward(d_emb_dict['d_token_emb'], caches['emb']['tok_cache'])
-    d_pos_emb = np.zeros_like(model_params['pos_emb'])
-    d_pos_emb[:caches['emb']['seq_len']] = d_emb_dict['d_pos_emb']
-
+    """Backpropagate from vocabulary logits to both embedding matrices."""
+    head = caches['lm_head']
+    d_hidden = d_logits @ head['w_lm'].T
+    ln_grad = layernorm_backward_full(d_hidden, caches['ln_f'])
+    d_emb, blocks = backward_through_all_blocks(
+        ln_grad['dx'], caches['blocks'], model_params['blocks'],
+    )
+    emb_grad = embedding_sum_backward(d_emb)
+    d_pos = np.zeros_like(model_params['pos_emb'])
+    d_pos[:d_emb.shape[1]] = emb_grad['d_pos_emb']
     return {
-        'tok_emb': d_tok_emb,
-        'pos_emb': d_pos_emb,
-        'blocks': grads_list,
-        'ln_f': {'gamma': layernorm_dict['dgamma'], 'beta': layernorm_dict['dbeta']},
-        'lm_head': {'w_lm': dw_lm, 'b_lm': db_lm}
+        'tok_emb': token_embedding_backward(emb_grad['d_token_emb'], caches['emb']),
+        'pos_emb': d_pos,
+        'blocks': blocks,
+        'ln_f': {'gamma': ln_grad['dgamma'], 'beta': ln_grad['dbeta']},
+        'lm_head': {
+            'w_lm': linear_backward_dw(d_logits, head),
+            'b_lm': d_logits.sum(axis=(0, 1)),
+        },
     }
 
-
-
-    pass
-
 # Step 147 - initialize_adam_moments
-import numpy as np
-
 def initialize_adam_moments(model_params):
     """Allocate zeroed Adam first- and second-moment buffers matching model_params."""
     # TODO: walk the nested parameter dict and build parallel (m, v) zero buffers
@@ -1947,8 +1710,6 @@ def adam_increment_step(t):
     pass
 
 # Step 150 - adam_update_first_moment
-import numpy as np
-
 def adam_update_first_moment(m, grad, beta1):
     """Return the updated Adam first-moment estimate."""
     # TODO: blend previous moment m with current grad using decay beta1
@@ -1974,8 +1735,6 @@ def adam_bias_correction(m, v, beta1, beta2, t):
     pass
 
 # Step 153 - adam_parameter_update
-import numpy as np
-
 def adam_parameter_update(param, m_hat, v_hat, lr, eps):
     """Apply the Adam update: param - lr * m_hat / (sqrt(v_hat) + eps)."""
     # TODO: return the updated parameter array of the same shape as param.
@@ -1984,82 +1743,77 @@ def adam_parameter_update(param, m_hat, v_hat, lr, eps):
     pass
 
 # Step 154 - wire_full_training_loop
-def wire_full_training_loop(params, train_ids, val_ids, block_size, batch_size, n_steps, lr, betas, eps):
-    """Run the full GPT training loop for n_steps and return (updated_params, history)."""
-    # TODO: drive sample-batch -> forward -> loss -> backward -> Adam-update for n_steps...
-    rng = np.random.default_rng()
+def logits_loss(logits, targets, *, gradient=False):
+    """Compute mean cross-entropy directly from logits using log-sum-exp."""
+    rows = logits.reshape(-1, logits.shape[-1])
+    targets = targets.ravel()
+    shifted = rows - rows.max(axis=1, keepdims=True)
+    exp = np.exp(shifted)
+    normalizer = exp.sum(axis=1, keepdims=True)
+    loss = (np.log(normalizer[:, 0]) - shifted[np.arange(len(targets)), targets]).mean()
+    if gradient:
+        d_logits = compute_dlogits(exp / normalizer, targets).reshape(logits.shape)
+        return float(loss), d_logits
+    return float(loss)
 
-    def adam_update(params, grads, m, v, t):
-        for key in params:
-            if isinstance(params[key], dict):
-                params[key], m[key], v[key] = adam_update(params[key], grads[key], m[key], v[key], t)
-            elif isinstance(params[key], list):
-                results = [adam_update(pi, gi, mi, vi, t) for pi, gi, mi, vi in zip(params[key], grads[key], m[key], v[key])]
-                params[key] = [result[0] for result in results]
-                m[key] = [result[1] for result in results]
-                v[key] = [result[2] for result in results]
-            else:
-                m[key] = adam_update_first_moment(m[key], grads[key], betas[0])
-                v[key] = adam_update_second_moment(v[key], grads[key], betas[1])
-                m_hat, v_hat = adam_bias_correction(m[key], v[key], betas[0], betas[1], t)
-                params[key] = adam_parameter_update(params[key], m_hat, v_hat, lr, eps)
-        return params, m, v
-    
-    # initialize parameters
+
+def wire_full_training_loop(params, train_ids, val_ids, block_size, batch_size, n_steps,
+                            lr, betas, eps, *, rng=None, on_step=None):
+    """Train in place with Adam and return the per-step training history.
+
+    An optional callback receives (params, history_entry) after each update.
+    Pass a learning-rate function to schedule updates by one-based step.
+    """
+    rng = np.random.default_rng() if rng is None else rng
     adam_m, adam_v = initialize_adam_moments(params)
-    t = initialize_adam_step_counter()
     history = []
 
-    # calculate according to sample-batch - forward - loss - backward - adam_update
-    for step in range(n_steps):
-        X, Y = get_batch(train_ids, block_size, batch_size ,rng)
-        logits, caches = full_model_forward(X, params)
-        # calculate loss
-        logits_flat = logits.reshape(-1, logits.shape[-1])
-        targets_flat = Y.reshape(-1)
-        probs = logits_to_probs_rowwise(logits_flat)
-        loss = cross_entropy_loss(probs, targets_flat)
-        # calculate dlogits
-        dlogits_flat = compute_dlogits(probs, targets_flat)
-        dlogits = dlogits_flat.reshape(logits.shape)
-        # calculate backward process
-        caches['emb'] = {'tok_cache': caches['emb'], 'seq_len': dlogits.shape[1]}
-        grads = full_model_backward(dlogits, caches, params)
-        # adam update
-        t += 1 # update t every loop
-        params, adam_m, adam_v = adam_update(params, grads, adam_m, adam_v, t)
-        history.append({'step': step, 'train_loss': loss})
-    
+    def adam_update(weights, grads, m, v, rate, step):
+        for key, grad in grads.items():
+            if isinstance(grad, dict):
+                adam_update(weights[key], grad, m[key], v[key], rate, step)
+            elif isinstance(grad, list):
+                for layer, layer_grad, layer_m, layer_v in zip(weights[key], grad, m[key], v[key]):
+                    adam_update(layer, layer_grad, layer_m, layer_v, rate, step)
+            else:
+                m[key] = adam_update_first_moment(m[key], grad, betas[0])
+                v[key] = adam_update_second_moment(v[key], grad, betas[1])
+                m_hat, v_hat = adam_bias_correction(m[key], v[key], *betas, step)
+                adam_parameter_update(weights[key], m_hat, v_hat, rate, eps)
+
+    for step in range(1, n_steps + 1):
+        x, y = get_batch(train_ids, block_size, batch_size, rng)
+        logits, caches = full_model_forward(x, params)
+        loss, d_logits = logits_loss(logits, y, gradient=True)
+        if not np.isfinite(loss):
+            raise FloatingPointError(f'Non-finite training loss at step {step}')
+        grads = full_model_backward(d_logits, caches, params)
+        adam_update(params, grads, adam_m, adam_v, lr(step) if callable(lr) else lr, step)
+        entry = {'step': step - 1, 'train_loss': loss}
+        history.append(entry)
+        if on_step is not None:
+            on_step(params, entry)
     return params, history
-    pass
 
 # Step 155 - logging_and_validation_loss
-def logging_and_validation_loss(params, val_ids, block_size, batch_size, n_eval_batches):
-    """Estimate validation cross-entropy loss by averaging over several batches."""
-    # TODO: sample n_eval_batches from val_ids and average the per-batch cross-entropy loss
-    rng = np.random.default_rng()
-    loss = 0
-
-    for batch in range(n_eval_batches):
-        X, Y = get_batch(val_ids, block_size, batch_size, rng)
-        logits, caches = full_model_forward(X, params)
-        logits_flat = logits.reshape(-1, logits.shape[-1])
-        targets_flat = Y.reshape(-1)
-        probs = stable_softmax_2d_rowwise(logits_flat)
-        batch_loss = cross_entropy_loss(probs, targets_flat)
-        loss += batch_loss
-    
+def logging_and_validation_loss(params, val_ids, block_size, batch_size, n_eval_batches, *, rng=None):
+    """Estimate validation cross-entropy using independently sampled batches."""
+    if n_eval_batches < 1:
+        raise ValueError('n_eval_batches must be positive')
+    rng = np.random.default_rng() if rng is None else rng
+    loss = 0.0
+    for _ in range(n_eval_batches):
+        x, y = get_batch(val_ids, block_size, batch_size, rng)
+        logits, _ = full_model_forward(x, params)
+        loss += logits_loss(logits, y)
     return loss / n_eval_batches
-    pass
 
 # Step 156 - encode_prompt
-import numpy as np
-
 def encode_prompt(prompt, stoi):
     """Encode a string prompt to an int ndarray of shape (1, T)."""
     # TODO: convert prompt characters to ids via stoi and reshape to (1, T)
     token_ids = encode_string(prompt, stoi)
-    return np.array(token_ids).reshape(1, len(token_ids))
+    return np.asarray(token_ids, dtype=np.int64).reshape(1, -1)
     pass
 
 # Step 157 - crop_context_to_block_size
@@ -2093,18 +1847,15 @@ def apply_temperature(logits, temperature):
 
 # Step 161 - top_k_filter
 def top_k_filter(logits, k):
-    """Return logits with all but the top-k entries per row set to -inf."""
-    # TODO: keep only the top-k logits per row, replace the rest with -inf.
+    """Keep the top k logits per row. None disables filtering."""
+    if k is None or k >= logits.shape[1]:
+        return logits.copy()
+    if k < 1:
+        raise ValueError('top_k must be positive')
+    top = np.argpartition(logits, -k, axis=1)[:, -k:]
     filtered = np.full_like(logits, -np.inf)
-    idx = min(k, logits.shape[1])
-    partition_idx = np.argpartition(logits, logits.shape[1]-idx, axis=1)
-    top_idx = partition_idx[:, -k:]
-
-    rows = np.arange(logits.shape[0])[:, None]
-    filtered[rows, top_idx] = logits[rows, top_idx]
-
+    np.put_along_axis(filtered, top, np.take_along_axis(logits, top, axis=1), axis=1)
     return filtered
-    pass
 
 # Step 162 - softmax_to_probs
 def softmax_to_probs(logits):
@@ -2117,12 +1868,11 @@ def softmax_to_probs(logits):
 def sample_one_token(probs, rng):
     """Sample one token id from probs of shape (1, vocab_size) using rng."""
     # TODO: draw a single next-token id from the categorical distribution probs[0]
-    return rng.choice(probs.shape[1], p=probs[0])
+    row = probs[0].astype(np.float64)
+    return rng.choice(len(row), p=row / row.sum())
     pass
 
 # Step 164 - append_token_to_sequence
-import numpy as np
-
 def append_token_to_sequence(context_ids, token_id):
     """Append token_id as a new final column to context_ids of shape (1, T)."""
     # TODO: return a (1, T+1) int array with token_id appended on the time axis
@@ -2131,24 +1881,24 @@ def append_token_to_sequence(context_ids, token_id):
 
 # Step 165 - generation_loop_for_n_steps
 def generation_loop_for_n_steps(params, prompt_ids, n_new_tokens, block_size, temperature, top_k, rng):
-    """Iteratively generate n_new_tokens by repeatedly forwarding the cropped context."""
-    # TODO: loop n_new_tokens times: crop, forward, last-step, temperature, top-k, softmax, sample, append
-    context_ids = prompt_ids.copy()
-
-    # extends a prompt using for loop
-    # crop - forward - last-step - temperature - top-k - softmax - sample - append
-    for _ in range(n_new_tokens):
-        cropped_context_ids = crop_context_to_block_size(context_ids, block_size)
-        logits = forward_to_get_logits(params, cropped_context_ids)
-        pos_logits = take_last_position_logits(logits)
-        scaled_logits = apply_temperature(pos_logits, temperature)
-        top_logits = top_k_filter(scaled_logits, top_k)
-        probs = softmax_to_probs(top_logits)
-        next_token_id = sample_one_token(probs, rng)
-        context_ids = append_token_to_sequence(context_ids, next_token_id)
-    
-    return context_ids
-    pass
+    """Generate characters autoregressively using only the latest context."""
+    if prompt_ids.ndim != 2 or prompt_ids.shape[0] != 1 or prompt_ids.size == 0:
+        raise ValueError('generation requires one non-empty prompt')
+    if not 0 < block_size <= len(params['pos_emb']) or n_new_tokens < 0:
+        raise ValueError('invalid context size or number of new tokens')
+    if not np.isfinite(temperature) or temperature <= 0:
+        raise ValueError('temperature must be finite and positive')
+    if top_k is not None and top_k < 1:
+        raise ValueError('top_k must be positive')
+    context = np.empty((1, prompt_ids.shape[1] + n_new_tokens), dtype=prompt_ids.dtype)
+    context[:, :prompt_ids.shape[1]] = prompt_ids
+    for i in range(prompt_ids.shape[1], context.shape[1]):
+        cropped = crop_context_to_block_size(context[:, :i], block_size)
+        logits = take_last_position_logits(forward_to_get_logits(params, cropped))
+        logits = apply_temperature(logits - logits.max(), temperature)
+        probs = softmax_to_probs(top_k_filter(logits, top_k))
+        context[0, i] = sample_one_token(probs, rng)
+    return context
 
 # Step 166 - decode_final_sequence
 def decode_final_sequence(generated_ids, itos):

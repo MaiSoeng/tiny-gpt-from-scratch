@@ -2,11 +2,40 @@
 
 Build a small character-level GPT end-to-end in pure NumPy, starting from tokenization and array basics and ending with multi-head self-attention, Adam, and sampling. Each step grows the same codebase from a bigram baseline into a fully working Transformer language model.
 
-## How to run
+## Run locally
+
+Install the NumPy dependency, then run the built-in demo and regression tests.
 
 ```bash
+python -m pip install -r requirements.txt
 python scaffold.py
+python -m unittest -v
 ```
+
+The demo trains a small model on a repeated toy corpus. The tests cover central finite differences across the parameter tree, causal masking, stable cross-entropy, training, checkpoint round-tripping, and generation.
+
+## Use the trained model
+
+```bash
+python scaffold.py generate --checkpoint skills/tiny-gpt-shakespeare/assets/shakespeare.npz --prompt "ROMEO:" --tokens 160 --seed 42
+```
+
+The bundled checkpoint is a character-level Shakespeare continuation model with 279,425 parameters and a 64-character context. See [the skill](skills/tiny-gpt-shakespeare/SKILL.md) for usage and [training details](skills/tiny-gpt-shakespeare/references/training.md) for the benchmark results.
+
+## Reproduce training and evaluation
+
+Download [Tiny Shakespeare](https://github.com/karpathy/char-rnn/blob/master/data/tinyshakespeare/input.txt) and keep the file's original bytes.
+
+```bash
+python -c "from pathlib import Path; Path('outputs').mkdir(exist_ok=True)"
+curl -L https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt -o outputs/tinyshakespeare.txt
+python scaffold.py train --corpus outputs/tinyshakespeare.txt --checkpoint outputs/shakespeare.npz
+python scaffold.py evaluate --corpus outputs/tinyshakespeare.txt --checkpoint outputs/shakespeare.npz
+```
+
+The chronological 90/5/5 split assigns the first 90% of characters to training, the next 5% to checkpoint selection, and the last 5% to test. The vocabulary is derived from training. For other UTF-8 corpora, choose a context size that fits all splits and ensure the training split contains their character set. Checkpoints store the corpus digest, architecture, vocabulary and weights in a NumPy archive loaded with pickle disabled.
+
+The Transformer uses learned token and position embeddings, causal multi-head self-attention, pre-LayerNorm residual blocks, and a ReLU feed-forward network. Training uses a hand-written backward pass, log-sum-exp cross-entropy, and Adam with linear warmup and cosine decay. Set `MKL_NUM_THREADS=2` or `OPENBLAS_NUM_THREADS=2` as applicable if CPU BLAS threading adds overhead on small batches.
 
 ## Steps
 
