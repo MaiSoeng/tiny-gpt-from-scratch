@@ -2129,8 +2129,26 @@ def append_token_to_sequence(context_ids, token_id):
     return np.append(context_ids, [[token_id]], axis=1)
     pass
 
-# Step 165 - generation_loop_for_n_steps (not yet solved)
-# TODO: implement
+# Step 165 - generation_loop_for_n_steps
+def generation_loop_for_n_steps(params, prompt_ids, n_new_tokens, block_size, temperature, top_k, rng):
+    """Iteratively generate n_new_tokens by repeatedly forwarding the cropped context."""
+    # TODO: loop n_new_tokens times: crop, forward, last-step, temperature, top-k, softmax, sample, append
+    context_ids = prompt_ids.copy()
+
+    # extends a prompt using for loop
+    # crop - forward - last-step - temperature - top-k - softmax - sample - append
+    for _ in range(n_new_tokens):
+        cropped_context_ids = crop_context_to_block_size(context_ids, block_size)
+        logits = forward_to_get_logits(params, cropped_context_ids)
+        pos_logits = take_last_position_logits(logits)
+        scaled_logits = apply_temperature(logits, temperature)
+        top_logits = top_k_filter(scaled_logits, top_k)
+        probs = softmax_to_probs(top_logits)
+        next_token_id = sample_one_token(probs, rng)
+        context_ids = append_token_to_sequence(context_ids, token_id)
+    
+    return context_ids
+    pass
 
 # Step 166 - decode_final_sequence (not yet solved)
 # TODO: implement
