@@ -2141,11 +2141,11 @@ def generation_loop_for_n_steps(params, prompt_ids, n_new_tokens, block_size, te
         cropped_context_ids = crop_context_to_block_size(context_ids, block_size)
         logits = forward_to_get_logits(params, cropped_context_ids)
         pos_logits = take_last_position_logits(logits)
-        scaled_logits = apply_temperature(logits, temperature)
+        scaled_logits = apply_temperature(pos_logits, temperature)
         top_logits = top_k_filter(scaled_logits, top_k)
         probs = softmax_to_probs(top_logits)
         next_token_id = sample_one_token(probs, rng)
-        context_ids = append_token_to_sequence(context_ids, token_id)
+        context_ids = append_token_to_sequence(context_ids, next_token_id)
     
     return context_ids
     pass
