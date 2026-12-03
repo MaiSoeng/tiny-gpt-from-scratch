@@ -16,6 +16,8 @@ Validation selected step 5,750. The shipped checkpoint's SHA-256 is `a82ecc7ae8f
 
 The trained model reduces test NLL by 33.0% relative to the bigram baseline over 55,769 test targets. Test character perplexity is 5.2998 and test bits per character is 2.4059. The checkpoint learns speaker cues, line breaks, and common word patterns. Samples can contain invented words and ungrammatical dialogue.
 
+The recorded [loss curve](../../../docs/training/shakespeare-loss.png) uses 250-step training means and fixed sampled validation batches. The raw values are in [shakespeare-history.csv](../../../docs/training/shakespeare-history.csv).
+
 ## Reproduce the scores
 
 Download the original corpus and use the `evaluate` subcommand of the script identified in [SKILL.md](../SKILL.md). The CLI verifies the source digest and prints validation and test NLL in nats per character.

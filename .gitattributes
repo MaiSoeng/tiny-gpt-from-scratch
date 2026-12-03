@@ -1,0 +1,2 @@
+recovery/data/*.txt text eol=lf
+docs/training/*.csv text eol=lf

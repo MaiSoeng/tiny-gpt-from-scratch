@@ -1,0 +1,37 @@
+{
+  "nll": 1.7248907089233398,
+  "accuracy": 0.515625,
+  "macro_f1": 0.4856271777003484,
+  "accepted": 21,
+  "examples": 64,
+  "accepted_accuracy": 0.8095238095238095,
+  "out_of_scope_auto_routed": 4,
+  "confusion": [
+    [
+      10,
+      2,
+      4,
+      0
+    ],
+    [
+      0,
+      12,
+      3,
+      1
+    ],
+    [
+      2,
+      3,
+      9,
+      2
+    ],
+    [
+      2,
+      8,
+      4,
+      2
+    ]
+  ],
+  "checkpoint_sha256": "9d828dc31b27120263f2b13aa11bb5cf8dd134a658e9888f8e104a474cee6e87",
+  "challenge_sha256": "7a7157c1974fb45f4bdcae1c779c61eb16bdbe16b44a21b5277b1ee4bdd23a92"
+}

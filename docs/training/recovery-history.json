@@ -1,0 +1,119 @@
+{
+  "selected_trial": "transfer-0.0005",
+  "selected_step": 375,
+  "decision_threshold": 0.65,
+  "settings": {
+    "seed": 42,
+    "steps_per_trial": 600,
+    "batch": 16,
+    "context": 64
+  },
+  "parameters": 299236,
+  "dataset_sha256": "d9ff5f9eb1b3a0a4368af2e83977a89ed82c4e83fde54d5c6ea6114df98072b1",
+  "base_sha256": "a82ecc7ae8f90afb5a3848a4944980249a85181e42d4a6bacd226642b2cfd3eb",
+  "examples": {
+    "train": 240,
+    "validation": 32,
+    "test": 40
+  },
+  "augmented_training_examples": 960,
+  "labels": [
+    "nutrition",
+    "activity",
+    "schedule",
+    "other"
+  ],
+  "trials": [
+    {
+      "name": "scratch-0.002",
+      "transferred": false,
+      "peak_lr": 0.002,
+      "best_step": 400,
+      "validation_nll": 0.5413807034492493
+    },
+    {
+      "name": "transfer-0.0005",
+      "transferred": true,
+      "peak_lr": 0.0005,
+      "best_step": 375,
+      "validation_nll": 0.4520561695098877
+    },
+    {
+      "name": "transfer-0.0015",
+      "transferred": true,
+      "peak_lr": 0.0015,
+      "best_step": 125,
+      "validation_nll": 0.533329427242279
+    }
+  ],
+  "validation": {
+    "nll": 0.4520561695098877,
+    "accuracy": 0.84375,
+    "macro_f1": 0.8386775762936753,
+    "accepted": 21,
+    "examples": 32,
+    "accepted_accuracy": 1.0,
+    "out_of_scope_auto_routed": 0,
+    "confusion": [
+      [
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        6,
+        1
+      ],
+      [
+        1,
+        2,
+        0,
+        5
+      ]
+    ]
+  },
+  "development_test": {
+    "nll": 0.3662165701389313,
+    "accuracy": 0.8,
+    "macro_f1": 0.7696180249955994,
+    "accepted": 25,
+    "examples": 40,
+    "accepted_accuracy": 1.0,
+    "out_of_scope_auto_routed": 0,
+    "confusion": [
+      [
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        9,
+        0
+      ],
+      [
+        2,
+        5,
+        0,
+        3
+      ]
+    ]
+  }
+}

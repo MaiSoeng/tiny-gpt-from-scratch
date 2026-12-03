@@ -1,0 +1,343 @@
+[train:nutrition]
+我想了解吃饭和营养
+癌症康复早餐怎么搭配
+可以给我一些食物选择吗
+怎么准备一顿均衡的午餐
+帮我安排晚餐
+蛋白质来源有哪些
+我想把水果和蔬菜加到饭里
+能列出一份买菜清单吗
+我的家人想帮我准备食物
+请帮我选适合记录的餐食
+有什么简单的饮食思路
+晚饭想吃清淡一点怎么安排
+营养和饮食是我最关心的
+早餐想换换口味
+今天吃什么好
+怎么安排一日三餐
+Help me plan my meals
+I need a shopping list for food
+How can I put together a balanced lunch
+What are sources of protein in a meal
+I want ideas for my breakfast
+Could we plan dinners this week
+Give me general nutrition information
+I want a simple menu for my family to prepare
+What vegetables could go with supper
+Let's work on food choices
+How could I organize my snacks
+Could you help with eating well
+I'd like to plan my food for today
+I need easy meal ideas
+
+[train:activity]
+怎么安排康复期运动
+我想规划今天的活动
+可以安排散步吗
+帮我记录批准的锻炼
+今天如何安排走路
+想在家做一些活动
+我想问关于运动的事情
+需要准备活动安排
+帮我计划一下步行
+我想记录每天走路
+康复活动怎么写在计划里
+运动让我有点担心
+想准备运动相关的问题
+我想了解活动和休息怎么搭配
+请帮我安排轻度锻炼
+What about exercise today
+I want to plan some movement
+Can you help plan a walk
+Please organize my approved workout
+I want to record my physical activity
+How do I build walking into my day
+Help me plan movement and rest
+I'd like to discuss safe exercise with my team
+I need a routine for approved activity
+Where can I write down my strength exercises
+Can we plan some time for walking
+I want to track the minutes I move
+Help me organize a gentle exercise session
+I would like an activity plan
+How can I schedule the walks my team approved
+
+[train:schedule]
+请帮我安排今天的日程
+帮我规划明天的时间表
+给我一个复诊准备清单
+我想把复诊时间写下来
+有随访预约需要整理
+今日康复日程怎么做
+我需要安排家人接送时间
+想把看医生的时间记下来
+帮我准备下次去医院要问的问题
+我想给今天留出休息时段
+怎么整理预约时间
+帮我做一个明天的康复计划
+我需要一份每日时间安排
+请整理我的复诊日历
+我想规划出门和休息
+Organize my daily schedule
+Help me plan tomorrow's calendar
+I want to prepare for my follow-up visit
+Make a checklist for my next appointment
+I need to record a clinic visit
+What should I put on my schedule today
+I'd like to arrange my follow-up
+Help me set up a timetable
+I need to plan transport to an appointment
+Can you organize my day
+I want reminders for my next checkup
+I need space for rest on my calendar
+Help me make a routine for the week
+Please build a plan for tomorrow
+Where do I note the time of my next follow-up
+
+[train:other]
+今天是什么天气
+帮我推荐一本书
+写一首诗
+巴黎在哪里
+给我写一封求职信
+帮我算一道数学题
+我想订机票
+能修复我的电脑吗
+我没有明确的需求
+想聊点别的
+检查代码哪里有问题
+帮我写一个程序
+我不确定问什么
+你好
+帮我翻译一段话
+Tell me a joke
+Recommend a movie
+What is the weather in London
+I have a question about computers
+Write me a poem
+Where is the nearest library
+How do I fix this code
+Can we chat about something else
+Translate a sentence for me
+I am not sure what I want
+Help me find a gift
+Please draft an email to my landlord
+What's the capital of Japan
+Book a hotel for me
+Good morning
+
+[train:nutrition]
+午饭想搭配豆腐和青菜
+家里要准备三餐和点心
+怎么整理一个采购食材的清单
+请给家人列餐食准备计划
+我主要想知道饭菜怎么搭配
+每日饮食里的蔬菜和蛋白质
+吃什么可以作为一般餐食
+康复阶段的餐饮选择怎么做
+我需要一份一周菜单
+什么菜能当做配菜
+能否给我简单的饮食建议
+我要挑些方便准备的食材
+想有一个饮食记录表
+为今天的两顿饭做个计划
+我想从熟悉的菜里选早餐
+What's a simple way to put together a meal
+I need help with the grocery list for meals
+Let's choose meals my household can make
+Help me prepare a few nutritious dishes
+What could I have to eat this morning
+Can we pick a source of protein for supper
+My question is about food during recovery
+I'd like to keep notes on what I eat
+I want a meal prep checklist
+I'd like to talk about lunch choices
+Could you give me some sample dishes
+How do I add a vegetable to my meals
+Can you suggest ordinary foods for a menu
+I want ideas for my daily meals
+Which meal ideas could I share with my caregiver
+
+[train:activity]
+今天活动可以在几点进行
+我想为在家活动留出时间
+帮我整理物理治疗师布置的动作
+步行的时间怎么记录
+康复师安排了坐位活动帮我排一下
+帮我写一个走路计划
+我要了解怎样登记活动情况
+能帮我组织获准的体育活动吗
+散步应该怎么安排进一天
+想规划每天的康复运动
+运动安排有哪些记录项
+我想安排走动和拉伸
+步行和休息怎么协调
+我的目标是安排适量的活动
+我要给运动留一段时间
+Please help set up time for physical activity
+Can you put today's exercise into a routine
+How should I write down minutes of walking
+My therapist assigned a seated activity
+I want to note what movement my team cleared
+We are planning the walking portion of the day
+Help me arrange some time to move
+I want a place for gentle exercises in my day
+Can you help with activity scheduling
+How do I record my walks
+The point of my question is exercise
+Can you fit my therapist's exercises into the day
+What should go into my physical activity record
+Can we make a movement checklist
+I would like to organize approved stretching
+
+[train:schedule]
+上午有门诊怎么安排其他事情
+我想做一个早中晚的待办清单
+梳理一下下一次检查的准备工作
+去门诊之前该记下哪些问题
+帮我排一排复查预约
+请帮我把休息段和看诊放在时间表
+我想列随访的准备事项
+康复中的作息和复查怎么规划
+想安排医疗预约和出行
+请给我列一天的时间安排
+出发去随访前想做个清单
+请整理我接下来几天的待办
+我想写好给医生的问题清单
+核对门诊时间后帮我安排行程
+要把复诊写进手账
+I need to organize visits and transportation
+Could you map out a typical day
+What should I take to a follow-up visit
+My appointment is after lunch and I need a daily plan
+I want to arrange a ride and leave time for rest
+Can you help plan an upcoming checkup
+I'd like to write a list of questions for my next visit
+Can you help me sort the calendar
+Help me prepare for my clinic appointments
+I want to organize the day's errands around my visit
+Please draw up a timetable for my recovery day
+I need to set a time for the hospital visit
+I'd like an itinerary for my next appointment day
+Can you help with a list of follow-up tasks
+I need to organize the hours between visits
+
+[train:other]
+我想买一台新的电视
+帮我整理旅行行李清单
+给我规划一个周末博物馆路线
+你能给会议写个议程吗
+想在家练习画画
+计划一下我搬家的步骤
+如何办理银行卡
+能不能替我出一份采购办公用品的清单
+聊聊钢琴和音乐
+窗外在下雨
+如何用表格统计费用
+写一段新年贺词
+三角形面积怎么算
+安排一个家庭电影之夜
+帮我准备驾照考试
+Could you plan a weekend sightseeing tour
+How can I choose a camera
+I want to get a job in a new city
+Please organize a packing list for a vacation
+What is the cheapest way to ship a package
+I'd like a plan to learn guitar
+Help me build a meeting agenda for work
+Can we set up my photography equipment
+I need an outline for a school essay
+Explain how credit cards work
+Give me the forecast for the weekend
+I'd like to schedule time to practice a new language
+How do I find a good podcast
+Help me edit a fictional story
+Can you plan a movie night with friends
+
+[validation:nutrition]
+我想准备这周的饮食
+给我一个搭配午饭的思路
+康复时能从哪些食物摄取蛋白质
+我希望整理可耐受的餐食
+Which foods might I put in my menu
+Any help with planning lunch and dinner
+I'd like my shopping to support better meals
+What can I add to breakfast for protein
+
+[validation:activity]
+医护允许的步行怎么纳入计划
+想为今天的散步腾出时间
+记录康复活动和运动量
+我想安排获准的锻炼
+Set aside time for my approved walks
+Please help organize my exercise options
+I want to fit gentle movement into my routine
+Could I make a plan for physical activity
+
+[validation:schedule]
+请整理复诊和路上的时间
+帮我制定当天的康复时间表
+我想准备下一次随访的清单
+明天有预约怎么分配时间
+Put my follow-up on today's timetable
+Let's plan the logistics of my clinic visit
+I need a daily checklist and a calendar entry
+Could you outline tomorrow's appointments
+
+[validation:other]
+我的手机坏了
+可以讲个故事吗
+火车几点发车
+想了解一下历史
+Give me a title for a short story
+Which laptop should I buy
+I forgot my computer password
+Can you explain this arithmetic problem
+
+[test:nutrition]
+我想为康复准备菜单和购物单
+今天的早餐和晚餐怎么搭配
+帮我看看日常餐食安排
+可以一起计划我明天吃什么吗
+帮我列些常见的高蛋白食物
+Could you sketch a meal routine
+What can I include on my grocery list
+The family is cooking and I need food ideas
+I'd like help choosing a protein food at lunch
+Let's plan something simple to eat today
+
+[test:activity]
+今天散步怎么写入康复计划
+锻炼活动想请你帮忙安排
+我想整理治疗团队允许的运动
+我想记录每天的步行时间
+早上留个时间做康复活动
+Can you help me record today's walk
+I'd like to organize a few gentle activities
+Find a place in my day for approved exercise
+My team cleared walking and I want a movement plan
+Help me set up time to move around
+
+[test:schedule]
+明天去医院随访帮我排个时间表
+帮我把接送和复诊排到日历里
+我想整理今天的待办事项和预约
+请帮我安排康复期间的每日时间
+下周随访前需要准备哪些问题
+Could you lay out my day around a follow-up
+I have an upcoming clinic appointment to organize
+Help me make a schedule with a rest break
+I want a list of things to bring to my next visit
+Our next checkup needs a calendar reminder
+
+[test:other]
+给我讲个笑话
+帮我写一个旅游攻略
+我想了解电影剧情
+翻译这份文件
+电脑总是蓝屏怎么办
+Could you name some good novels
+What causes a solar eclipse
+Help me with a software project
+I want to learn a new language
+Tell me the score of the last match

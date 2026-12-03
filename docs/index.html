@@ -190,6 +190,27 @@
     color: var(--text);
     text-decoration: none;
   }
+
+  .results-grid {
+    display: grid;
+    gap: 18px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  }
+  .result-card {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    border-radius: 12px;
+    padding: 20px;
+  }
+  .result-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+  }
+  .result-card a { color: var(--text); }
+  .hero-content .project-links { margin-top: 18px; }
+  .project-links a { color: var(--text); margin: 0 8px; }
 </style>
 </head>
 <body>
@@ -200,11 +221,32 @@
   <section class="hero" id="hero">
     <div class="hero-content">
       <h1>Tiny GPT From Scratch</h1>
+      <nav class="project-links" aria-label="Project">
+        <a href="#results">Training results</a>
+        <a href="https://github.com/MaiSoeng/tiny-gpt-from-scratch">Source and quick start</a>
+        <a href="https://github.com/MaiSoeng/tiny-gpt-from-scratch/blob/main/docs/skill-demos.md">Skill examples</a>
+      </nav>
     </div>
   </section>
 
   <div class="wrap">
-    
+    <section class="section" id="results">
+      <h2 class="section-title">Trained models and skills</h2>
+      <div class="results-grid">
+        <article class="result-card">
+          <h3 class="part-title">Tiny Shakespeare</h3>
+          <img src="training/shakespeare-loss.png" alt="Training and sampled validation loss decline over 6,000 updates" loading="lazy">
+          <p class="part-description">The selected checkpoint reached test NLL 1.6677, 33% below the smoothed bigram baseline.</p>
+          <a href="https://github.com/MaiSoeng/tiny-gpt-from-scratch/tree/main/skills/tiny-gpt-shakespeare">Shakespeare skill and benchmark</a>
+        </article>
+        <article class="result-card">
+          <h3 class="part-title">癌症康复日程</h3>
+          <img src="recovery-window.png" alt="Local recovery planner displaying a fictional Chinese day plan" loading="lazy">
+          <p class="part-description">Local prototype for meal, approved activity, and follow-up planning. The tuned intent model proposes topics for confirmation.</p>
+          <a href="https://github.com/MaiSoeng/tiny-gpt-from-scratch/blob/main/docs/recovery.md">App guide and independent evaluation</a>
+        </article>
+      </div>
+    </section>
 
     <section class="section how-section" id="how-section">
       <h2 class="section-title">How it was built</h2>

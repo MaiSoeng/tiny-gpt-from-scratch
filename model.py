@@ -1757,6 +1757,34 @@ def logits_loss(logits, targets, *, gradient=False):
     return float(loss)
 
 
+class Adam:
+    """Stateful Adam optimizer for nested model parameters."""
+
+    def __init__(self, params, betas=(0.9, 0.99), eps=1e-8):
+        self.params = params
+        self.betas = betas
+        self.eps = eps
+        self.m, self.v = initialize_adam_moments(params)
+        self.t = initialize_adam_step_counter()
+
+    def step(self, grads, lr):
+        self.t = adam_increment_step(self.t)
+        self._update(self.params, grads, self.m, self.v, lr)
+
+    def _update(self, weights, grads, m, v, lr):
+        for key, grad in grads.items():
+            if isinstance(grad, dict):
+                self._update(weights[key], grad, m[key], v[key], lr)
+            elif isinstance(grad, list):
+                for layer, layer_grad, layer_m, layer_v in zip(weights[key], grad, m[key], v[key]):
+                    self._update(layer, layer_grad, layer_m, layer_v, lr)
+            else:
+                m[key] = adam_update_first_moment(m[key], grad, self.betas[0])
+                v[key] = adam_update_second_moment(v[key], grad, self.betas[1])
+                m_hat, v_hat = adam_bias_correction(m[key], v[key], *self.betas, self.t)
+                adam_parameter_update(weights[key], m_hat, v_hat, lr, self.eps)
+
+
 def wire_full_training_loop(params, train_ids, val_ids, block_size, batch_size, n_steps,
                             lr, betas, eps, *, rng=None, on_step=None):
     """Train in place with Adam and return the per-step training history.
@@ -1765,21 +1793,8 @@ def wire_full_training_loop(params, train_ids, val_ids, block_size, batch_size, 
     Pass a learning-rate function to schedule updates by one-based step.
     """
     rng = np.random.default_rng() if rng is None else rng
-    adam_m, adam_v = initialize_adam_moments(params)
+    optimizer = Adam(params, betas, eps)
     history = []
-
-    def adam_update(weights, grads, m, v, rate, step):
-        for key, grad in grads.items():
-            if isinstance(grad, dict):
-                adam_update(weights[key], grad, m[key], v[key], rate, step)
-            elif isinstance(grad, list):
-                for layer, layer_grad, layer_m, layer_v in zip(weights[key], grad, m[key], v[key]):
-                    adam_update(layer, layer_grad, layer_m, layer_v, rate, step)
-            else:
-                m[key] = adam_update_first_moment(m[key], grad, betas[0])
-                v[key] = adam_update_second_moment(v[key], grad, betas[1])
-                m_hat, v_hat = adam_bias_correction(m[key], v[key], *betas, step)
-                adam_parameter_update(weights[key], m_hat, v_hat, rate, eps)
 
     for step in range(1, n_steps + 1):
         x, y = get_batch(train_ids, block_size, batch_size, rng)
@@ -1788,7 +1803,7 @@ def wire_full_training_loop(params, train_ids, val_ids, block_size, batch_size, 
         if not np.isfinite(loss):
             raise FloatingPointError(f'Non-finite training loss at step {step}')
         grads = full_model_backward(d_logits, caches, params)
-        adam_update(params, grads, adam_m, adam_v, lr(step) if callable(lr) else lr, step)
+        optimizer.step(grads, lr(step) if callable(lr) else lr)
         entry = {'step': step - 1, 'train_loss': loss}
         history.append(entry)
         if on_step is not None:

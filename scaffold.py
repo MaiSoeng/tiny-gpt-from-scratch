@@ -1,6 +1,7 @@
 """Train, evaluate, or sample from the NumPy character-level GPT."""
 
 import argparse
+import csv
 import hashlib
 import json
 import math
@@ -19,8 +20,9 @@ TOY_CORPUS = (
 
 
 def build_model(vocab_size, block_size, d_model=16, n_heads=2, d_ff=32, n_layers=2,
-                *, rng=None, dtype=np.float64):
-    if min(vocab_size, block_size, d_model, n_heads, d_ff, n_layers) < 1:
+                *, rng=None, dtype=np.float64, output_size=None):
+    output_size = vocab_size if output_size is None else output_size
+    if min(vocab_size, block_size, d_model, n_heads, d_ff, n_layers, output_size) < 1:
         raise ValueError("model dimensions must be positive")
     rng = np.random if rng is None else rng
     return {
@@ -29,8 +31,8 @@ def build_model(vocab_size, block_size, d_model=16, n_heads=2, d_ff=32, n_layers
         "blocks": gpt.stack_transformer_blocks(n_layers, d_model, n_heads, d_ff, rng=rng, dtype=dtype),
         "ln_f": {"gamma": np.ones(d_model, dtype=dtype), "beta": np.zeros(d_model, dtype=dtype)},
         "lm_head": {
-            "w_lm": rng.standard_normal((d_model, vocab_size)).astype(dtype) * 0.02,
-            "b_lm": np.zeros(vocab_size, dtype=dtype),
+            "w_lm": rng.standard_normal((d_model, output_size)).astype(dtype) * 0.02,
+            "b_lm": np.zeros(output_size, dtype=dtype),
         },
         "block_size": block_size,
         "vocab_size": vocab_size,
@@ -134,6 +136,8 @@ def read_corpus(path):
 def train(args):
     if args.corpus.resolve() == args.checkpoint.resolve():
         raise ValueError("the corpus and checkpoint must use different paths")
+    if args.history and args.history.resolve() in {args.corpus.resolve(), args.checkpoint.resolve()}:
+        raise ValueError("use a separate path for the training history")
     text, corpus_hash = read_corpus(args.corpus)
     vocab, train_ids, val_ids, test_ids = corpus_splits(text)
     if min(len(train_ids), len(val_ids), len(test_ids)) <= args.block_size:
@@ -163,6 +167,7 @@ def train(args):
 
     best_loss = math.inf
     recent_losses = []
+    curve = []
 
     def on_step(current, entry):
         nonlocal best_loss
@@ -178,7 +183,9 @@ def train(args):
             best_loss = val
             metadata.update(best_step=step, selection_validation_nll=val)
             save_checkpoint(args.checkpoint, current, metadata)
-        print(f"step={step:>5} train_nll={np.mean(recent_losses):.4f} sampled_val_nll={val:.4f}", flush=True)
+        train_nll = float(np.mean(recent_losses))
+        curve.append((step, train_nll, val))
+        print(f"step={step:>5} train_nll={train_nll:.4f} sampled_val_nll={val:.4f}", flush=True)
         recent_losses.clear()
 
     warmup = max(1, min(100, args.steps // 10))
@@ -193,6 +200,12 @@ def train(args):
         params, train_ids, val_ids, args.block_size, args.batch_size, args.steps,
         schedule, (0.9, 0.99), 1e-8, rng=np.random.default_rng(args.seed + 1), on_step=on_step,
     )
+    if args.history:
+        args.history.parent.mkdir(parents=True, exist_ok=True)
+        with args.history.open("w", encoding="utf-8", newline="") as file:
+            writer = csv.writer(file)
+            writer.writerow(("step", "train_nll", "sampled_validation_nll"))
+            writer.writerows(curve)
     params, metadata = load_checkpoint(args.checkpoint)
     test_nll = full_split_loss(params, test_ids, args.batch_size)
     metadata["metrics"] = {
@@ -248,6 +261,7 @@ def main():
     training = commands.add_parser("train", help="train on UTF-8 text and save the best checkpoint")
     training.add_argument("--corpus", type=Path, required=True)
     training.add_argument("--checkpoint", type=Path, required=True)
+    training.add_argument("--history", type=Path, help="save logged training and validation losses as CSV")
     for name, default in {
         "steps": 6000, "batch-size": 24, "block-size": 64, "d-model": 96, "n-heads": 4,
         "n-layers": 3, "d-ff": 256, "eval-every": 250, "eval-batches": 16,

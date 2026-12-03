@@ -1,0 +1,71 @@
+[test:nutrition]
+What's a quick breakfast I can eat before work?
+化疗已经结束了，午饭带什么去公司方便些？
+Any ideas for dinners that don't need a stove?
+最近都在家吃，买点什么能搭出几顿饭？
+Can you give me some protein ideas besides meat?
+早上不爱吃甜的，有什么简单的早餐？
+What could I put on toast to make breakfast more filling?
+我一个人吃，晚饭怎么搭配比较省事？
+I'd like a few no-cook snacks to pack for the train.
+总是吃米饭，主食还能换成哪些？
+What would a day of low-prep meals look like in recovery?
+素食的话，便当里放什么能补充蛋白质？
+Can you turn this week's dinners into a grocery list?
+周末只想做一次饭，有哪些菜适合分装带走？
+Could you suggest something to drink with meals besides soda?
+和家里人吃一样的菜，怎么给自己凑一盘有菜有主食的？
+
+[test:activity]
+I got cleared to move more. Where do I start if walks are all I've done?
+出门走路不方便，在屋里能做点什么活动？
+How could I ease back into using resistance bands?
+散步走多快算是轻松的速度？
+Can I make a short movement break out of things I can do at my desk?
+这周下雨，散步能换成什么室内活动？
+What are some easy ways to work on balance at home?
+想重新练力量，有没有不需要器械的入门动作？
+Could you give me a few options for staying active without a gym?
+上班一直坐着，起来活动一下能做哪些动作？
+How do I choose between a short bike ride and an easy walk?
+想把现在的十分钟散步慢慢加长，该怎么安排运动量？
+I'd like to get back to gardening. What light movement could help me ease in?
+不想跳也不想跑，有哪些在家能做的低冲击运动？
+What could I do for a gentle warm-up before I head out?
+我的团队同意我恢复运动了，刚开始怎么选运动强度？
+
+[test:schedule]
+Can you map my first week back at work with breaks and a lunch slot?
+下周有两个半天要出门，帮我把吃饭、散步和休息排一下。
+Can you move the errands and afternoon break around my Wednesday appointment?
+我想要一张一周作息表，工作日和周末分开。
+Could you give me a simple morning-to-evening rhythm for a recovery day at home?
+上午开会，下午要接孩子，帮我给三餐和休息留个时间。
+I'd like one place to plan chores, meals, and quiet time for the week.
+周二下午出门，周四在家，能帮我把这周的日常安排写下来吗？
+Can you make a blank daily template with room for regular meals and downtime?
+每天会议时间都不一样，帮我做个可以填的休养时间表。
+What would a week look like with one lighter day between busy days?
+能做个两天的恢复期安排吗？周六出门，周日想留在家休息。
+I have the walks and dinners figured out. Can you put them on a calendar with my other plans?
+我想把下午的家务挪开，腾一段时间午休，能重排一下吗？
+Can you organize my day around two fixed calls and an early bedtime?
+早上九点上班，晚上六点到家，帮我排个包含饭点和休息的工作日作息。
+
+[test:other]
+Can you clean up the formatting in my lunch invitation?
+帮我把“晚饭后散步”翻成英文。
+What does recovery mode do on an Android phone?
+帮我给照片里的狗加个小帽子。
+What should I call a group chat for my walking club?
+帮我把日历里的时区缩写换成全称。
+I'm looking at next week. Where do I start?
+我想把买菜清单按拼音排序。
+Can you write a two-line poem about rain on the garden path?
+帮我想几个桌游队名，和运动有关也可以。
+What is the difference between a grocery receipt and an invoice?
+帮我写条消息问同事今天中午开不开会。
+How do I sort calendar events in a spreadsheet?
+这个工具都能帮我做什么？
+Can you draft a thank-you note to someone who brought dinner over?
+这张公园的导览图上，虚线一般是什么意思？
